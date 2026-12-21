@@ -19,7 +19,7 @@ This script automatically checks new torrents and adds trackers&#xD;
   <Category>Downloaders:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://unpkg.com/@tabler/icons-png@2.0.0-beta/icons/playlist-add.png</Icon>
+  <Icon>https://raw.githubusercontent.com/djismgaming/docker-templates/main/images/transmission-tracker-add-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
